@@ -1,0 +1,46 @@
+{
+  "name": "@nebruma/palette",
+  "version": "0.1.0",
+  "description": "Source of truth for the Nebruma colour palette: flavours, semantic roles, contrast tests.",
+  "type": "module",
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./src/index.mjs",
+    "./color": "./src/color.mjs",
+    "./palette.json": "./dist/palette.json",
+    "./palette.css": "./dist/palette.css",
+    "./palette.scss": "./dist/palette.scss",
+    "./palette.lua": "./dist/palette.lua"
+  },
+  "files": [
+    "src",
+    "dist",
+    "palette.json",
+    "theme.json"
+  ],
+  "keywords": [
+    "nebruma",
+    "palette",
+    "color-scheme",
+    "theme",
+    "dark",
+    "light",
+    "wcag"
+  ],
+  "homepage": "https://nebruma.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nebruma/palette.git"
+  },
+  "author": "Denis Ciccale",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test \"test/**/*.test.mjs\""
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

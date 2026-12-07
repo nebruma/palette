@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run contrast and distinctness gates
+        run: npm test
+
+      - name: Build dist outputs
+        run: npm run build
+
+      - name: Check for generated output drift
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            echo "::error::dist/ outputs are out of sync with palette.json. Run 'npm run build' and commit the output."
+            git status --short
+            git diff --stat
+            exit 1
+          fi

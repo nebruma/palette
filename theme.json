@@ -1,0 +1,9 @@
+{
+  "id": "nebruma",
+  "name": "Nebruma",
+  "org": "nebruma",
+  "placeholder": false,
+  "description": "A dark, vibrant space colour scheme. One palette, every editor and terminal.",
+  "author": "Denis Ciccale",
+  "license": "MIT"
+}
