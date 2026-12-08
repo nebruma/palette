@@ -32,7 +32,7 @@
   "homepage": "https://nebruma.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/nebruma/palette.git"
+    "url": "git+https://github.com/nebruma/palette.git"
   },
   "author": "Denis Ciccale",
   "scripts": {
