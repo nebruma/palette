@@ -1,4 +1,4 @@
-// Quality gates from the PRD (section 6). Run: npm test
+// Quality gates (see README). Run: npm test
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { palette, flavorList, COLOR_KEYS, contrast, deltaE } from "../src/index.mjs";
