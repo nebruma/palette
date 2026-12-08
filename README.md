@@ -43,6 +43,10 @@ Each flavour has 12 neutrals (`crust` → `bright`), a selection colour (`sel`) 
 
 ## Use it in a port
 
+```sh
+npm install --save-dev @nebruma/palette
+```
+
 ```js
 import { flavorList, darkFlavor } from "@nebruma/palette";
 
@@ -51,7 +55,7 @@ darkFlavor.syntax.keyword;   // "#c46cf0"  (roles come resolved to hex)
 darkFlavor.ansi;             // 16 terminal colours
 ```
 
-Until the package is published, ports depend on it with `"@nebruma/palette": "file:../palette"`.
+Ports commit their generated files, so users of a port never need this package. Only a port's build and CI use it.
 
 ## Quality gates (`npm test`)
 
