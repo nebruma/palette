@@ -1,6 +1,6 @@
 {
   "$comment": "Source of truth. Keys are the public API: renaming or removing one is a breaking change.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "flavors": {
     "dark": {
       "name": "Dark",
