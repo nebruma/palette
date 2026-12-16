@@ -1,6 +1,6 @@
 {
   "name": "@nebruma/palette",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Source of truth for the Nebruma colour palette: flavours, semantic roles, contrast tests.",
   "type": "module",
   "publishConfig": {
